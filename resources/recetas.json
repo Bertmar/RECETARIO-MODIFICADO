@@ -1,0 +1,302 @@
+{
+    "Rocoto Relleno": {
+        "Info": {
+            "duracion": "50min",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "400 por porción",
+            "descripcion": "Rocotos rellenos con carne picada y queso, un plato típico de Arequipa"
+        },
+        "Ingredientes": [
+            "4 rocotos grandes",
+            "300 g de carne molida",
+            "1 cebolla picada",
+            "2 dientes de ajo picados",
+            "1 huevo duro picado",
+            "100 g de queso fresco",
+            "1/4 taza de pasas",
+            "2 cucharadas de ají panca",
+            "1 cucharadita de comino",
+            "Sal y pimienta al gusto",
+            "Aceite vegetal",
+            "Harina para empanizar"
+        ],
+        "Procedimiento": [
+            "Cortar la tapa de los rocotos y vaciar las semillas y venas.",
+            "En una sartén, sofreír la cebolla y ajo hasta transparentes.",
+            "Agregar la carne molida y cocinar hasta dorar.",
+            "Incorporar ají panca, comino, sal, pimienta, pasas y huevo duro.",
+            "Rellenar los rocotos con la mezcla y cubrir con queso.",
+            "Empanizar con harina y freír en aceite caliente hasta dorados.",
+            "Servir calientes."
+        ],
+        "Imagen": "https://www.peru.travel/Contenido/General/Imagen/es/126/1.1/rocoto-relleno-gastronomia.jpg",
+        "color": "#F5DEB3"
+    },
+
+    "Olluquito con Charqui": {
+        "Info": {
+            "duracion": "45min",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "350 por porción",
+            "descripcion": "Tubérculo andino con carne seca, un guiso tradicional"
+        },
+        "Ingredientes": [
+            "500 g de olluquito",
+            "200 g de charqui (carne seca)",
+            "1 cebolla picada",
+            "2 dientes de ajo picados",
+            "2 ajíes amarillos picados",
+            "1/2 taza de queso fresco",
+            "1 taza de caldo de verduras",
+            "Aceite vegetal",
+            "Sal y pimienta al gusto",
+            "Culantro picado"
+        ],
+        "Procedimiento": [
+            "Remojar el charqui en agua por 30 minutos y deshilachar.",
+            "Pelar y cortar los olluquitos en rodajas.",
+            "Sofreír cebolla, ajo y ají amarillo en aceite.",
+            "Agregar el charqui y olluquitos, cocinar por 10 minutos.",
+            "Verter el caldo y cocinar a fuego bajo hasta que los olluquitos estén tiernos.",
+            "Incorporar queso y culantro al final.",
+            "Servir con arroz."
+        ],
+        "Imagen": "https://i.ytimg.com/vi/Q-aK5GJQ1MI/maxresdefault.jpg",
+        "color": "#D2B48C"
+    },
+
+    "Carapulcra": {
+        "Info": {
+            "duracion": "60min",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "380 por porción",
+            "descripcion": "Guiso de papa seca con carne de cerdo y ají"
+        },
+        "Ingredientes": [
+            "500 g de papa seca",
+            "300 g de carne de cerdo",
+            "1 cebolla picada",
+            "2 dientes de ajo picados",
+            "2 ajíes amarillos picados",
+            "1/2 taza de maní tostado",
+            "1 taza de caldo de pollo",
+            "Aceite vegetal",
+            "Sal y pimienta al gusto",
+            "Culantro picado"
+        ],
+        "Procedimiento": [
+            "Remojar la papa seca en agua por 30 minutos.",
+            "Cortar la carne en cubos y dorar en aceite.",
+            "Agregar cebolla, ajo y ají, sofreír.",
+            "Incorporar la papa seca y caldo, cocinar por 40 minutos.",
+            "Agregar maní molido y culantro.",
+            "Servir con arroz."
+        ],
+        "Imagen": "https://www.apega.pe/wp-content/uploads/2025/08/receta-de-carapulcra-pollo-800x445.jpg.webp",
+        "color": "#F0E68C"
+    },
+
+    "Seco de Cordero": {
+        "Info": {
+            "duracion": "70min",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "420 por porción",
+            "descripcion": "Cordero guisado con culantro y verduras"
+        },
+        "Ingredientes": [
+            "500 g de cordero en presas",
+            "2 manojos de culantro",
+            "1 cebolla picada",
+            "4 dientes de ajo picados",
+            "2 ajíes verdes picados",
+            "1 taza de arvejas",
+            "1 zanahoria picada",
+            "1 taza de cerveza negra",
+            "Aceite vegetal",
+            "Sal y pimienta al gusto"
+        ],
+        "Procedimiento": [
+            "Licuar el culantro con agua para hacer un puré.",
+            "Dorar el cordero en aceite.",
+            "Sofreír cebolla, ajo y ají.",
+            "Agregar puré de culantro, verduras y cerveza.",
+            "Cocinar a fuego bajo por 50 minutos.",
+            "Servir con arroz."
+        ],
+        "Imagen": "https://www.joseantonio.com.pe/wp-content/uploads/2019/07/seco-de-cordero-1.jpg",
+        "color": "#98FB98"
+    },
+
+    "Pollo a la Brasa": {
+        "Info": {
+            "duracion": "60min + marinado",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "450 por porción",
+            "descripcion": "Pollo marinado y asado, acompañado de papas"
+        },
+        "Ingredientes": [
+            "1 pollo entero",
+            "4 dientes de ajo molidos",
+            "2 cucharadas de ají panca",
+            "1/2 taza de vinagre",
+            "1 cucharada de comino",
+            "Sal y pimienta al gusto",
+            "Papas para freír",
+            "Aceite vegetal"
+        ],
+        "Procedimiento": [
+            "Marinar el pollo con ajo, ají panca, vinagre, comino, sal y pimienta por 2 horas.",
+            "Asar el pollo en horno o parrilla por 45 minutos.",
+            "Freír las papas.",
+            "Servir con salsa criolla."
+        ],
+        "Imagen": "https://www.comida-peruana.com/base/stock/Recipe/pollo-a-la-brasa/pollo-a-la-brasa_web.jpg",
+        "color": "#FFD700"
+    },
+
+    "Tequeños": {
+        "Info": {
+            "duracion": "30min",
+            "porciones": "6 porciones",
+            "dificultad": "Fácil",
+            "categoria": "Aperitivo",
+            "calorias": "250 por porción",
+            "descripcion": "Palitos de queso envueltos en masa frita"
+        },
+        "Ingredientes": [
+            "200 g de queso blanco",
+            "1 taza de harina",
+            "1 huevo",
+            "1/2 taza de leche",
+            "Aceite para freír",
+            "Sal al gusto"
+        ],
+        "Procedimiento": [
+            "Mezclar harina, huevo, leche y sal para hacer masa.",
+            "Cortar el queso en palitos.",
+            "Envolver cada palito en masa.",
+            "Freír en aceite caliente hasta dorados.",
+            "Servir con salsa."
+        ],
+        "Imagen": "https://comedera.com/wp-content/uploads/sites/9/2022/06/tequenos-peruanos.jpg?w=480&h=270&crop=1",
+        "color": "#FFFACD"
+    },
+
+    "Mazamorra Morada": {
+        "Info": {
+            "duracion": "40min",
+            "porciones": "6 porciones",
+            "dificultad": "Fácil",
+            "categoria": "Postre",
+            "calorias": "200 por porción",
+            "descripcion": "Postre de maíz morado con frutas"
+        },
+        "Ingredientes": [
+            "1 kg de maíz morado",
+            "1/2 kg de azúcar",
+            "1 rama de canela",
+            "1 taza de frutas confitadas",
+            "1 limón",
+            "Agua"
+        ],
+        "Procedimiento": [
+            "Hervir el maíz morado con canela y limón por 30 minutos.",
+            "Colar y agregar azúcar.",
+            "Cocinar hasta espesar.",
+            "Agregar frutas y enfriar.",
+            "Servir frío."
+        ],
+        "Imagen": "https://perudelights.com/wp-content/uploads/2012/07/DSC058141-1024x565.jpg",
+        "color": "#DDA0DD"
+    },
+
+    "Picarones": {
+        "Info": {
+            "duracion": "45min",
+            "porciones": "6 porciones",
+            "dificultad": "Media",
+            "categoria": "Postre",
+            "calorias": "300 por porción",
+            "descripcion": "Buñuelos de camote y zapallo con miel"
+        },
+        "Ingredientes": [
+            "500 g de camote",
+            "500 g de zapallo",
+            "2 tazas de harina",
+            "1 taza de azúcar",
+            "Aceite para freír",
+            "Miel de chancaca"
+        ],
+        "Procedimiento": [
+            "Hervir camote y zapallo, hacer puré.",
+            "Mezclar con harina y azúcar para masa.",
+            "Freír en aceite caliente.",
+            "Servir con miel."
+        ],
+        "Imagen": "https://www.peru.travel/Contenido/General/Imagen/es/301/1.1/picarones.jpg",
+        "color": "#FFA07A"
+    },
+
+    "Alfajores": {
+        "Info": {
+            "duracion": "50min",
+            "porciones": "10 porciones",
+            "dificultad": "Media",
+            "categoria": "Postre",
+            "calorias": "220 por porción",
+            "descripcion": "Galletas rellenas de manjarblanco"
+        },
+        "Ingredientes": [
+            "2 tazas de harina",
+            "1 taza de mantequilla",
+            "1/2 taza de azúcar glas",
+            "1 huevo",
+            "Manjarblanco para rellenar",
+            "Coco rallado"
+        ],
+        "Procedimiento": [
+            "Mezclar harina, mantequilla, azúcar y huevo.",
+            "Hacer galletas y hornear.",
+            "Rellenar con manjarblanco.",
+            "Rebozar en coco."
+        ],
+        "Imagen": "https://morenacocina.com/wp-content/uploads/2022/04/P1010800-1024x789.jpg",
+        "color": "#F5F5DC"
+    },
+
+    "Chicha Morada": {
+        "Info": {
+            "duracion": "30min",
+            "porciones": "6 porciones",
+            "dificultad": "Fácil",
+            "categoria": "Bebida",
+            "calorias": "100 por porción",
+            "descripcion": "Bebida refrescante de maíz morado"
+        },
+        "Ingredientes": [
+            "1 kg de maíz morado",
+            "1 piña",
+            "1 rama de canela",
+            "Clavos de olor",
+            "Azúcar al gusto",
+            "Limón"
+        ],
+        "Procedimiento": [
+            "Hervir maíz morado con piña y canela por 20 minutos.",
+            "Colar y agregar azúcar y limón.",
+            "Enfriar y servir."
+        ],
+        "Imagen": "https://www.peru.travel/Contenido/General/Imagen/es/653/1.1/chicha-morada-limon.jpg",
+        "color": "#8B0000"
+    }
+}
